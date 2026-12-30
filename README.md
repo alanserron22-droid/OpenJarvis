@@ -187,3 +187,4 @@ OpenJarvis is part of [Intelligence Per Watt](https://www.intelligence-per-watt.
 ## License
 
 [Apache 2.0](LICENSE)
+open-jarvis.github.io/OpenJarvis/install.sh
